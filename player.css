@@ -1,0 +1,9 @@
+header,aside,.rail,#compare,body:not(.busy) #edit,body.busy #auto,body.busy #play{display:none!important}
+html,body{margin:0;height:100%;overflow:auto;background:#eff7f6}body{display:grid;place-items:center;background:radial-gradient(ellipse at 50% 35%,#fffbee,#d9eee9)}
+main,body.busy main,section,body.busy section{display:flex!important;flex-direction:column;align-items:center;justify-content:center;width:100%;height:auto;min-height:0;max-width:none;padding:0;margin:0;gap:6px;overflow:visible}
+#tools,#roomZoom{align-items:center;justify-content:center;flex-wrap:wrap;gap:5px;margin:0;padding:0}
+#tools button,#roomZoom button{font-size:14px;padding:6px 10px;min-width:30px;line-height:1.2;height:34px;border-radius:12px}
+#play,#levelsMenu{background:#107368;color:white}
+#scene,body.busy #scene{width:min(98vw,calc((100dvh - 136px)*.5625),720px)!important;max-height:none!important;max-width:none!important;height:auto!important;aspect-ratio:9/16;border-radius:18px;box-shadow:0 6px 24px #27484926}
+#status{color:#234b4b;text-align:center;font-size:14px;width:min(96vw,540px);white-space:normal;height:auto;min-height:32px}
+@media(max-width:420px){#roomZoom button{padding:4px 6px;font-size:12px}}
